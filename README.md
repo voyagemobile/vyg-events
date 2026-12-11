@@ -115,7 +115,7 @@ console.log({
 
 ## 3. Meta CAPI `event_id` Deduplication
 
-Generate the exact same deterministic, URL-safe `event_id` on both your browser Meta Pixel (`fbq`) and server-side Meta Conversions API + VYG Profiles ingest so conversions never double-count across Meta's 48-hour deduplication window:
+Generate the exact same deterministic, URL-safe `event_id` on both your browser Meta Pixel (`fbq`) / [`@vyg/pixel`](https://github.com/voyagemobile/vyg-pixel) and server-side Meta Conversions API + VYG Profiles ingest so conversions never double-count across Meta's 48-hour deduplication window:
 
 ```ts
 import {
@@ -259,6 +259,7 @@ Or install the validated 5-skill Claude Plugin from [`voyagemobile/vyg-mcp`](htt
 
 ## Ecosystem Links & Support
 
+- **Standalone `@vyg/pixel` Browser & TS SDK (MIT, GPC-Aware, AI Referral Detection):** [https://github.com/voyagemobile/vyg-pixel](https://github.com/voyagemobile/vyg-pixel)
 - **VYG Starters (10 Runnable Node/TS Templates & 2026 Benchmarks):** [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters)
 - **VYG MCP Server & Claude Plugin (`ai.vyg/mcp`):** [https://github.com/voyagemobile/vyg-mcp](https://github.com/voyagemobile/vyg-mcp)
 - **6-Model Multi-Touch Attribution Hub:** [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution)
