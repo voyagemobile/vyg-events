@@ -1,0 +1,45 @@
+name: Publish to npm
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+
+      - name: Upgrade npm for OIDC Trusted Publishing support
+        run: npm install -g npm@latest
+
+      - name: Run ESM unit and policy tests
+        run: node --test tests/*.test.mjs
+
+      - name: Run CommonJS smoke and parity check
+        run: node tests/cjs-smoke.cjs
+
+      - name: Publish with npm OIDC Trusted Publishing or NPM_TOKEN fallback
+        env:
+          NPM_TOKEN_SECRET: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -n "$NPM_TOKEN_SECRET" ]; then
+            export NODE_AUTH_TOKEN="$NPM_TOKEN_SECRET"
+            npm publish --provenance --access public
+          else
+            # Clear setup-node placeholder authToken line so OIDC Trusted Publishing handles auth cleanly.
+            rm -f "${NPM_CONFIG_USERCONFIG:-$HOME/.npmrc}"
+            npm publish --provenance --access public
+          fi

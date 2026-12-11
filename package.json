@@ -1,0 +1,65 @@
+{
+  "name": "@vyg/events",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/JS SDK for VYG Events API: HMAC-SHA256 signing, Meta CAPI event_id deduplication, and webhook verification.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs && node tests/cjs-smoke.cjs",
+    "test:esm": "node --test tests/*.test.mjs",
+    "test:cjs": "node tests/cjs-smoke.cjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voyagemobile/vyg-events.git"
+  },
+  "homepage": "https://www.vyg.ai/mcp",
+  "bugs": {
+    "url": "https://github.com/voyagemobile/vyg-events/issues"
+  },
+  "keywords": [
+    "vyg",
+    "events",
+    "hmac",
+    "webhooks",
+    "attribution",
+    "meta-capi",
+    "clickhouse",
+    "customer-data-warehouse",
+    "mcp",
+    "analytics",
+    "ecommerce",
+    "shopify",
+    "resend",
+    "loops",
+    "klaviyo",
+    "omnisend"
+  ]
+}
