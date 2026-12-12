@@ -257,6 +257,13 @@ Or install the validated 5-skill Claude Plugin from [`voyagemobile/vyg-mcp`](htt
 
 ---
 
+## Guides & Free Developer/Marketer Tools
+
+- **Developer & Messaging Guides:** [Transactional Email](https://www.vyg.ai/transactional-email) | [Transactional SMS](https://www.vyg.ai/transactional-sms) | [Email Marketing for SaaS](https://www.vyg.ai/email-marketing-for-saas) | [Marketing Automation](https://www.vyg.ai/marketing-automation) | [SMS for Business](https://www.vyg.ai/sms-for-business)
+- **Free Tools & Open Pricing Index:** [SMS Character & Cost Counter](https://www.vyg.ai/tools/sms-character-and-cost-counter) | [SMS Compliance & Quiet Hours Checker](https://www.vyg.ai/tools/sms-compliance-and-quiet-hours-checker) | [2026 Email & SMS Pricing Index](https://www.vyg.ai/research/2026-email-and-sms-pricing-index)
+
+---
+
 ## Ecosystem Links & Support
 
 - **Standalone `@vyg/pixel` Browser & TS SDK (MIT, GPC-Aware, AI Referral Detection):** [https://github.com/voyagemobile/vyg-pixel](https://github.com/voyagemobile/vyg-pixel)
